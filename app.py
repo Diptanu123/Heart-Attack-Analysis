@@ -319,8 +319,8 @@ def main():
     with col2:
         st.markdown("## 📈 Model Information")
         st.info("""
-        **ExtraTreesClassifier Model**
-        - Accuracy: 96%
+        **Random Forest Model**
+        - Accuracy: 89%
         - Features: 11 clinical parameters
         - Training Data: 918 patients
         - Cross-validated performance
